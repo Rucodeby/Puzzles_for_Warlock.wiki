@@ -119,4 +119,31 @@
 ],
 ```
 Я не наю можно ли сделать имена и фразы на русском т.к. с кодировкой не работал. Отступ идёт не от центра экрана, а от центра группы монстров. Чем меньше `scale` тем больше монстр и наоборот, но `scale` работает только на текстуру, так что настраивать размеры хитбокса придётся вручную. `Scale` обязателен без шаблона, иначе монстр не отобразится. `fade` - Увядание, Тоесть смерть в конце Х хода, оно необязательно.
-![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/relativepoint.png) 
+![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/relativepoint.png)
+# Английские названия
+Здесь находятся таблицы названий с английского на русский
+## Карты
+### Латаносец
+|Англ|Рус|
+|:--------:|:--------:|
+|Defend_R|Оборона к.|
+|Strike_R|Удар к.|
+|Inflame|Воспламенение|
+|Whirlwind|Вихрь|
+|Battle Trance|Боевой транс|
+|Uppercut|Апперкот|
+|Blood For Blood|Кровь за кровь|
+|Dark Embrace|Объятия тьмы|
+|Fire Breathing|Огненное дыхание|
+|Flame Barrier|Огненный барьер|
+|Power Through|Второе дыхание|
+|Rupture|Разрыв|
+|Infernal Blade|Адский клинок|
+|Bloodletting|Кровопускание|
+|Seeing Red|Красная пелена|
+|Pummel|Избиение|
+|Rage|Ярость|
+|Feel No Pain|Забыть о боли|
+|Hemokinesis|Гемокинез|
+|Entrench|Окопаться|
+|Bludgeon|Костолом|
